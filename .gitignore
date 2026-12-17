@@ -2,3 +2,11 @@ libft/tests
 *.o
 so_long_invalidator
 so_long/so_long_tester
+# Build files
+*.a
+*.out
+*.swp
+pipex/pipex
+push_swap/push_swap
+push_swap/checker
+so_long/so_long
